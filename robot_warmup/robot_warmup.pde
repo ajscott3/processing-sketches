@@ -3,7 +3,7 @@
 // "Getting Started with Processing" by Casey Reas and Ben Fry
 
 size(400, 400);
-background(0, 153, 204);   // blue sky
+background(227, 161, 30);   // sunset sky
 strokeWeight(2);           // thicker outlines
 
 // Antennas
@@ -17,15 +17,15 @@ line(260, 210, 300, 270);
 
 // Head
 fill(200);
-rect(150, 90, 100, 80);
+rect(140, 90, 120, 80);
 
 // Eyes
 fill(255);
-ellipse(180, 125, 30, 30);
-ellipse(220, 125, 30, 30);
+ellipse(180, 75, 30, 30);
+ellipse(220, 75, 30, 30);
 fill(0);
-ellipse(180, 125, 10, 10);
-ellipse(220, 125, 10, 10);
+ellipse(180, 75, 10, 10);
+ellipse(220, 75, 10, 10);
 
 // Mouth
 line(180, 155, 220, 155);
@@ -39,8 +39,8 @@ rect(140, 190, 120, 130);
 
 // Button
 fill(255, 0, 0);
-ellipse(200, 230, 20, 20);
+ellipse(200, 305, 20, 20);
 
 // Legs
-line(170, 320, 170, 370);
-line(230, 320, 230, 370);
+line(170, 320, 170, 400);
+line(230, 320, 230, 400);
